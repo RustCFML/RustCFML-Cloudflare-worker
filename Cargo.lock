@@ -505,8 +505,8 @@ checksum = "613afe47fcd5fac7ccf1db93babcb082c5994d996f20b8b159f2ad1658eb5724"
 
 [[package]]
 name = "cfml-codegen"
-version = "0.760.0"
-source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.760.0#fac036da09462cea226f1ad50abb0f9593965891"
+version = "0.761.0"
+source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.761.0#5e349865e74195264102cba8b5f1a1e475946dcb"
 dependencies = [
  "cfml-common",
  "cfml-compiler",
@@ -515,8 +515,8 @@ dependencies = [
 
 [[package]]
 name = "cfml-common"
-version = "0.760.0"
-source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.760.0#fac036da09462cea226f1ad50abb0f9593965891"
+version = "0.761.0"
+source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.761.0#5e349865e74195264102cba8b5f1a1e475946dcb"
 dependencies = [
  "chrono",
  "chrono-tz",
@@ -532,16 +532,16 @@ dependencies = [
 
 [[package]]
 name = "cfml-compiler"
-version = "0.760.0"
-source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.760.0#fac036da09462cea226f1ad50abb0f9593965891"
+version = "0.761.0"
+source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.761.0#5e349865e74195264102cba8b5f1a1e475946dcb"
 dependencies = [
  "cfml-common",
 ]
 
 [[package]]
 name = "cfml-config"
-version = "0.760.0"
-source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.760.0#fac036da09462cea226f1ad50abb0f9593965891"
+version = "0.761.0"
+source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.761.0#5e349865e74195264102cba8b5f1a1e475946dcb"
 dependencies = [
  "indexmap",
  "log",
@@ -553,12 +553,12 @@ dependencies = [
 [[package]]
 name = "cfml-module-abi"
 version = "0.1.0"
-source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.760.0#fac036da09462cea226f1ad50abb0f9593965891"
+source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.761.0#5e349865e74195264102cba8b5f1a1e475946dcb"
 
 [[package]]
 name = "cfml-qoq"
-version = "0.760.0"
-source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.760.0#fac036da09462cea226f1ad50abb0f9593965891"
+version = "0.761.0"
+source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.761.0#5e349865e74195264102cba8b5f1a1e475946dcb"
 dependencies = [
  "cfml-common",
  "indexmap",
@@ -569,8 +569,8 @@ dependencies = [
 
 [[package]]
 name = "cfml-sanitize"
-version = "0.760.0"
-source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.760.0#fac036da09462cea226f1ad50abb0f9593965891"
+version = "0.761.0"
+source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.761.0#5e349865e74195264102cba8b5f1a1e475946dcb"
 dependencies = [
  "ego-tree",
  "quick-xml",
@@ -580,8 +580,8 @@ dependencies = [
 
 [[package]]
 name = "cfml-stdlib"
-version = "0.760.0"
-source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.760.0#fac036da09462cea226f1ad50abb0f9593965891"
+version = "0.761.0"
+source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.761.0#5e349865e74195264102cba8b5f1a1e475946dcb"
 dependencies = [
  "ab_glyph",
  "aes",
@@ -624,8 +624,8 @@ dependencies = [
 
 [[package]]
 name = "cfml-vm"
-version = "0.760.0"
-source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.760.0#fac036da09462cea226f1ad50abb0f9593965891"
+version = "0.761.0"
+source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.761.0#5e349865e74195264102cba8b5f1a1e475946dcb"
 dependencies = [
  "bincode",
  "cfml-codegen",
@@ -661,8 +661,8 @@ dependencies = [
 
 [[package]]
 name = "cfml-worker"
-version = "0.760.0"
-source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.760.0#fac036da09462cea226f1ad50abb0f9593965891"
+version = "0.761.0"
+source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.761.0#5e349865e74195264102cba8b5f1a1e475946dcb"
 dependencies = [
  "cfml-codegen",
  "cfml-common",
