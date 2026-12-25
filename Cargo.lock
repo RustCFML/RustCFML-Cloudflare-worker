@@ -505,8 +505,8 @@ checksum = "613afe47fcd5fac7ccf1db93babcb082c5994d996f20b8b159f2ad1658eb5724"
 
 [[package]]
 name = "cfml-codegen"
-version = "0.766.0"
-source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.766.0#71886460888b3bdc47baf55e11ea18e0e8373def"
+version = "0.767.1"
+source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.767.1#22296130127a9fca2843546e5e905bce4435a2cd"
 dependencies = [
  "cfml-common",
  "cfml-compiler",
@@ -515,8 +515,8 @@ dependencies = [
 
 [[package]]
 name = "cfml-common"
-version = "0.766.0"
-source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.766.0#71886460888b3bdc47baf55e11ea18e0e8373def"
+version = "0.767.1"
+source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.767.1#22296130127a9fca2843546e5e905bce4435a2cd"
 dependencies = [
  "chrono",
  "chrono-tz",
@@ -532,16 +532,16 @@ dependencies = [
 
 [[package]]
 name = "cfml-compiler"
-version = "0.766.0"
-source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.766.0#71886460888b3bdc47baf55e11ea18e0e8373def"
+version = "0.767.1"
+source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.767.1#22296130127a9fca2843546e5e905bce4435a2cd"
 dependencies = [
  "cfml-common",
 ]
 
 [[package]]
 name = "cfml-config"
-version = "0.766.0"
-source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.766.0#71886460888b3bdc47baf55e11ea18e0e8373def"
+version = "0.767.1"
+source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.767.1#22296130127a9fca2843546e5e905bce4435a2cd"
 dependencies = [
  "indexmap",
  "log",
@@ -553,12 +553,12 @@ dependencies = [
 [[package]]
 name = "cfml-module-abi"
 version = "0.1.0"
-source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.766.0#71886460888b3bdc47baf55e11ea18e0e8373def"
+source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.767.1#22296130127a9fca2843546e5e905bce4435a2cd"
 
 [[package]]
 name = "cfml-qoq"
-version = "0.766.0"
-source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.766.0#71886460888b3bdc47baf55e11ea18e0e8373def"
+version = "0.767.1"
+source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.767.1#22296130127a9fca2843546e5e905bce4435a2cd"
 dependencies = [
  "cfml-common",
  "indexmap",
@@ -569,8 +569,8 @@ dependencies = [
 
 [[package]]
 name = "cfml-sanitize"
-version = "0.766.0"
-source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.766.0#71886460888b3bdc47baf55e11ea18e0e8373def"
+version = "0.767.1"
+source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.767.1#22296130127a9fca2843546e5e905bce4435a2cd"
 dependencies = [
  "ego-tree",
  "quick-xml",
@@ -580,8 +580,8 @@ dependencies = [
 
 [[package]]
 name = "cfml-stdlib"
-version = "0.766.0"
-source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.766.0#71886460888b3bdc47baf55e11ea18e0e8373def"
+version = "0.767.1"
+source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.767.1#22296130127a9fca2843546e5e905bce4435a2cd"
 dependencies = [
  "ab_glyph",
  "aes",
@@ -604,6 +604,7 @@ dependencies = [
  "indexmap",
  "jsonschema",
  "kamadak-exif",
+ "libc",
  "log",
  "md-5 0.10.6",
  "once_cell",
@@ -624,8 +625,8 @@ dependencies = [
 
 [[package]]
 name = "cfml-vm"
-version = "0.766.0"
-source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.766.0#71886460888b3bdc47baf55e11ea18e0e8373def"
+version = "0.767.1"
+source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.767.1#22296130127a9fca2843546e5e905bce4435a2cd"
 dependencies = [
  "bincode",
  "cfml-codegen",
@@ -661,8 +662,8 @@ dependencies = [
 
 [[package]]
 name = "cfml-worker"
-version = "0.766.0"
-source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.766.0#71886460888b3bdc47baf55e11ea18e0e8373def"
+version = "0.767.1"
+source = "git+https://github.com/RustCFML/RustCFML.git?tag=v0.767.1#22296130127a9fca2843546e5e905bce4435a2cd"
 dependencies = [
  "cfml-codegen",
  "cfml-common",
@@ -1689,7 +1690,6 @@ dependencies = [
  "qoi",
  "ravif",
  "rayon",
- "rgb",
  "tiff",
  "zune-core",
  "zune-jpeg",
@@ -3231,6 +3231,7 @@ version = "1.0.150"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "e8014e44b4736ed0538adeecded0fce2a272f22dc9578a7eb6b2d9993c74cfb9"
 dependencies = [
+ "indexmap",
  "itoa",
  "memchr",
  "serde",
